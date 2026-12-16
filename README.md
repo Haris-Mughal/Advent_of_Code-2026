@@ -9,6 +9,8 @@ Here you'll find all my solutions for 12 days, crafted in an efficient and reada
 **Advent of Code** is an annual coding challenge with fun, festive puzzles for each day of December.  
 This repo contains my solutions implemented in **Python**, along with clear notes, examples, and outputs.
 
+.
+
 ![Calender 2026](</public/Screenshot 2026-12-12 101241.png>)
 
 .
